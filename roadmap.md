@@ -9,5 +9,5 @@
 - [x] Vercel copy verified in a real browser: pages load, video and background show, staff link opens the working staff area, and applications send from the Vercel address.
 
 # Sitemap
-- [ ] Add and verify a static sitemap for the four public pages.
-- [ ] Push the sitemap to the current website repository without changing other files.
+- [x] Add and verify a static sitemap for the four public pages.
+- [x] Push the sitemap to the current website repository without changing other files.
