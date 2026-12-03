@@ -7,3 +7,7 @@
 - [x] Owner decision: stick with the Lovable site; the leftover `vercel` branch on GitHub is kept as-is, not deleted.
 - [x] Publish and confirm the live site serves the current code (Fees page fix, staff link pointing at the current address).
 - [x] Vercel copy verified in a real browser: pages load, video and background show, staff link opens the working staff area, and applications send from the Vercel address.
+
+# Sitemap
+- [ ] Add and verify a static sitemap for the four public pages.
+- [ ] Push the sitemap to the current website repository without changing other files.
