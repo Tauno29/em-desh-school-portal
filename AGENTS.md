@@ -39,5 +39,6 @@ use the editor.
 - Hero background: gallery image with homepage_role 'hero' becomes the .hero background (app.js).
 - Palette is white and blue.
 - Keep the sitemap in public/sitemap.xml for the imported static HTML pages so the same file works on Lovable and static hosting; exclude staff/API URLs and omit lastmod without authoritative page-specific content dates.
+- Scope public HTML search directives by hostname using the synchronous head script; also send X-Robots-Tag on the Lovable homepage handler. Why: static Vercel exports must remain indexable while the Lovable service host stays accessible but out of search.
 - External homepage/gallery reads use an allowlisted, credential-free public content adapter and Netlify same-origin proxy redirects to the stable Lovable production host; private storage signing stays on Cloud because managed service credentials cannot be exported to Netlify.
 - Public homepage/gallery responses replace signed storage links with stable absolute Lovable-host /api/public/school/media/<path> links (homepage/ and gallery/ only) with cache headers. Why: Netlify cannot run server routes; anything server-side (media, application POST via /api/public/application, staff area) uses absolute Lovable URLs when served from Netlify.
