@@ -11,3 +11,5 @@
 # Sitemap
 - [x] Add and verify a static sitemap for the four public pages.
 - [x] Push the sitemap to the current website repository without changing other files.
+- [x] Correct sitemap URLs to the custom domain, push to GitHub, and verify the deployed XML.
+- [ ] Check Google's remaining reported errors — waiting for the exact error from the owner.
