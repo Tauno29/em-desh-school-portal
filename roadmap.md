@@ -12,4 +12,4 @@
 - [x] Add and verify a static sitemap for the four public pages.
 - [x] Push the sitemap to the current website repository without changing other files.
 - [x] Correct sitemap URLs to the custom domain, push to GitHub, and verify the deployed XML.
-- [ ] Check Google's remaining reported errors — waiting for the exact error from the owner.
+- [x] Confirm Google's four "URL not allowed" errors refer to the old Lovable URLs; the live sitemap now contains only same-domain URLs.
